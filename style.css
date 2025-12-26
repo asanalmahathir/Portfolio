@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0a0f24; /* Deep navy */
+    color: #e6e6e6;
+    line-height: 1.6;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(120deg, #000000, #07152d); 
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.tagline {
+    margin-top: 10px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* SOCIAL LINKS */
+.social a {
+    color: #9fc8ff;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.social a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* HEADINGS */
+h2 {
+    margin-bottom: 10px;
+    color: #9fc8ff;
+    border-left: 4px solid #4da3ff;
+    padding-left: 10px;
+}
+
+/* CARDS */
+.card {
+    background: #0e162e;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    border-left: 4px solid #4da3ff;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
+}
+
+.card h3 {
+    color: #b5d4ff;
+}
+
+/* LISTS */
+.skills ul,
+.list {
+    list-style: square inside;
+    margin-left: 10px;
+}
+
+ul li {
+    margin-bottom: 5px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000000;
+    color: #9fc8ff;
+    margin-top: 30px;
+    border-top: 2px solid #4da3ff;
+}
+
